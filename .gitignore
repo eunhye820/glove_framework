@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# 체크포인트 (용량 큼)
+policy/checkpoint.pt
+policy/*.pt
+
+# 수집 데이터 (용량 큼)
+data/raw/*.hdf5
+data/processed/
+
+# 스크린샷
+*.png
+
+# 환경
+.env
+*.log
